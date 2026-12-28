@@ -1,4 +1,4 @@
-# ATAC-seq processing (PDX or human)
+# ATAC-seq processing pipeline (PDX or human)
 
 `atac_preprocess.sh` processes one sample with two paired-end libraries (ATAC_1 and ATAC_2)
 
