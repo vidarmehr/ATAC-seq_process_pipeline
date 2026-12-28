@@ -40,15 +40,15 @@ You also need a human BWA index, plus a mouse index for PDX. Chromosome names mu
 ## Usage
 
 ```bash
-chmod +x atac_preprocess.sh
+chmod +x ATAC-seq_process.sh
 
 # PDX
-./atac_preprocess.sh -a L1_R1.fastq.gz -b L1_R2.fastq.gz \
+./ATAC-seq_process.sh -a L1_R1.fastq.gz -b L1_R2.fastq.gz \
   -c L2_R1.fastq.gz -d L2_R2.fastq.gz -s S1 -o results -i refs \
   -m PDX -H refs/human_genome -M refs/mouse_genome -r genes.bed -t 16
 
 # Human only
-./atac_preprocess.sh -a L1_R1.fastq.gz -b L1_R2.fastq.gz \
+./ATAC-seq_process.sh -a L1_R1.fastq.gz -b L1_R2.fastq.gz \
   -c L2_R1.fastq.gz -d L2_R2.fastq.gz -s S2 -o results -i refs \
   -m human -H refs/human_genome -r genes.bed -t 16
 ```
